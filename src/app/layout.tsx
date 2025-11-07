@@ -3,8 +3,8 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
   title: {
-    template: '%s - Radiant',
-    default: 'Radiant - Close every deal',
+    template: '%s - WEB3UP',
+    default: 'WEB3UP - Students Playground to Apply Tech to Real Challenges',
   },
 }
 
@@ -23,7 +23,7 @@ export default function RootLayout({
         <link
           rel="alternate"
           type="application/rss+xml"
-          title="The Radiant Blog"
+          title="WEB3UP"
           href="/blog/feed.xml"
         />
       </head>
