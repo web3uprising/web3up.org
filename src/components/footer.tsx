@@ -16,11 +16,10 @@ function CallToAction() {
         </p>
       </hgroup>
       <p className="mx-auto mt-6 max-w-xs text-sm/6 text-gray-500">
-        Get the cheat codes for selling and unlock your team&apos;s revenue
-        potential.
+        Fill out the form so we know of your existence and can reach out to you.
       </p>
       <div className="mt-6">
-        <Button className="w-full sm:w-auto" href="#">
+        <Button className="w-full sm:w-auto" href="https://docs.google.com/forms/d/e/1FAIpQLSdXVu_BB2kt-qBYKn6Ha1thTth8-pO4a_8oLO2ynSDxv3auGA/viewform?usp=dialog">
           Get started
         </Button>
       </div>

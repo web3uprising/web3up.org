@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: {
     template: '%s - WEB3UP',
-    default: 'WEB3UP - Students Playground to Apply Tech to Real Challenges',
+    default: 'WEB3UP',
   },
 }
 
@@ -27,7 +27,7 @@ export default function RootLayout({
           href="/blog/feed.xml"
         />
       </head>
-      <body className="text-gray-950 antialiased">{children}</body>
+      <body className="text-gray-950 antialiased" style={{ fontFamily: 'Georgia, serif' }}>{children}</body>
     </html>
   )
 }

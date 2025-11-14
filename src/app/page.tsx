@@ -21,7 +21,7 @@ function Hero() {
         <Navbar
           banner={
             <Link
-              href="/blog/radiant-raises-100m-series-a-from-tailwind-ventures"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSdXVu_BB2kt-qBYKn6Ha1thTth8-pO4a_8oLO2ynSDxv3auGA/viewform?usp=dialog"
               className="flex items-center gap-1 rounded-full bg-fuchsia-950/35 px-3 py-0.5 text-sm/6 font-medium text-white data-hover:bg-fuchsia-950/30"
             >
               WEB3UP is open to all students now!
@@ -29,17 +29,19 @@ function Hero() {
             </Link>
           }
         />
-        <div className="pt-16 pb-24 sm:pt-24 sm:pb-32 md:pt-32 md:pb-48">
-          <h1 className="font-display text-6xl/[0.9] font-medium tracking-tight text-balance text-gray-950 sm:text-8xl/[0.8] md:text-9xl/[0.8]">
-            Europe&apos;s 1º Students Decentralized Autonomous Association
+        <div className="flex flex-col gap-8 pt-12 pb-24 sm:pt-24 sm:pb-32 md:pt-12 md:pb-48">
+          <h1 className="font-display text-6xl/[1.0] font-medium tracking-tight text-balance text-gray-950 sm:text-8xl/[1.0] md:text-9xl/[1.0]">
+            Web3 <br />
+            University Students <br />
+            Learn, Build, Get Hired
           </h1>
-          <p className="mt-8 max-w-lg text-xl/7 font-medium text-gray-950/75 sm:text-2xl/8">
-            Use technology to tackle real-world challenges—from creative
-            industries to legal systems and engineering solutions. Get
-            mentorship, partners, and funding to turn ideas into action.
+          <p className="max-w-xl text-xl/7 font-medium text-gray-950/75 sm:text-2xl/8">
+            Tackle real-world challenges with web3 technology. Access
+            mentorship, funding, and job opportunities to grow your career and
+            network.
           </p>
-          <div className="mt-12 flex flex-col gap-x-6 gap-y-4 sm:flex-row">
-            <Button href="#">Get started</Button>
+          <div className="flex flex-col gap-x-6 gap-y-4 sm:flex-row">
+            <Button href="https://docs.google.com/forms/d/e/1FAIpQLSdXVu_BB2kt-qBYKn6Ha1thTth8-pO4a_8oLO2ynSDxv3auGA/viewform?usp=dialog">Get started</Button>
           </div>
         </div>
       </Container>

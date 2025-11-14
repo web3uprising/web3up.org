@@ -7,7 +7,7 @@ export function LogoCloud({
     <div
       className={clsx(
         className,
-        'flex justify-between max-sm:mx-auto max-sm:max-w-md max-sm:flex-wrap max-sm:justify-evenly max-sm:gap-x-4 max-sm:gap-y-4',
+        'flex justify-start gap-4 max-sm:mx-auto max-sm:max-w-md max-sm:flex-wrap max-sm:justify-evenly max-sm:gap-x-4 max-sm:gap-y-4',
       )}
     >
       <img
@@ -18,7 +18,7 @@ export function LogoCloud({
       <img
         alt="RMTerra"
         src="/logo-cloud/logo-rmterra.png"
-        className="h-16 max-sm:mx-auto sm:h-20 lg:h-24 bg-gray-900 px-4 py-2 rounded"
+        className="h-16 items-center rounded-xl bg-[#2d2d23ff] px-4 py-2 max-sm:mx-auto sm:h-16 lg:h-18"
       />
     </div>
   )
