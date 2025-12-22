@@ -4,7 +4,7 @@ import { Container } from './container'
 import { Gradient } from './gradient'
 import { Subheading } from './text'
 
-function CallToAction() {
+function CallToAction({ onOpenModal }: { onOpenModal: () => void }) {
   return (
     <div className="relative pt-20 pb-16 text-center sm:py-24">
       <hgroup>
@@ -19,7 +19,7 @@ function CallToAction() {
         Fill out the form so we know of your existence and can reach out to you.
       </p>
       <div className="mt-6">
-        <Button className="w-full sm:w-auto" href="https://docs.google.com/forms/d/e/1FAIpQLSdXVu_BB2kt-qBYKn6Ha1thTth8-pO4a_8oLO2ynSDxv3auGA/viewform?usp=dialog">
+        <Button className="w-full sm:w-auto" onClick={onOpenModal}>
           Get started
         </Button>
       </div>
@@ -35,13 +35,13 @@ function Copyright() {
   )
 }
 
-export function Footer() {
+export function Footer({ onOpenModal }: { onOpenModal: () => void }) {
   return (
     <footer>
       <Gradient className="relative">
         <div className="absolute inset-2 rounded-4xl bg-white/80" />
         <Container>
-          <CallToAction />
+          <CallToAction onOpenModal={onOpenModal} />
           <PlusGrid className="pb-16">
             <PlusGridRow className="flex justify-between">
               <div>
